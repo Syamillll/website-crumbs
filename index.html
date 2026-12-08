@@ -7,8 +7,6 @@
 
   <title>Crumbs | Coffee & Dessert</title>
 
-  <meta name="description" content="Nikmati kopi dan dessert favoritmu di Crumbs.">
-
   <style>
     * {
       margin: 0;
@@ -41,21 +39,26 @@
       color: white;
       text-decoration: none;
       margin-left: 20px;
-      font-size: 14px;
     }
 
     .hero {
-      min-height: 450px;
+      min-height: 500px;
       display: flex;
       align-items: center;
       justify-content: center;
       text-align: center;
       padding: 50px 20px;
-      background: #e9d8c5;
+      background:
+        linear-gradient(
+          rgba(48,34,28,0.45),
+          rgba(48,34,28,0.45)
+        ),
+        url("Menu Crumbs.jpeg") center/cover;
+      color: white;
     }
 
     .hero h1 {
-      font-size: 48px;
+      font-size: 55px;
       margin-bottom: 20px;
     }
 
@@ -85,8 +88,6 @@
     }
 
     .section p {
-      max-width: 650px;
-      margin: 0 auto 25px;
       line-height: 1.7;
     }
 
@@ -99,14 +100,14 @@
 
     .product {
       background: white;
-      padding: 20px;
+      padding: 18px;
       border-radius: 15px;
       box-shadow: 0 4px 15px rgba(0,0,0,0.08);
     }
 
     .product img {
       width: 100%;
-      height: 220px;
+      height: 230px;
       object-fit: cover;
       border-radius: 10px;
       margin-bottom: 15px;
@@ -116,8 +117,24 @@
       margin-bottom: 10px;
     }
 
-    .product p {
-      margin-bottom: 15px;
+    .product .price {
+      font-weight: bold;
+      margin: 12px 0;
+    }
+
+    .product .button {
+      margin-top: 10px;
+    }
+
+    .about {
+      background: #e9d8c5;
+    }
+
+    .about img {
+      width: 100%;
+      max-width: 600px;
+      border-radius: 15px;
+      margin-top: 25px;
     }
 
     footer {
@@ -135,10 +152,11 @@
 
       nav a {
         margin: 0 7px;
+        font-size: 13px;
       }
 
       .hero h1 {
-        font-size: 36px;
+        font-size: 38px;
       }
 
       .products {
@@ -154,14 +172,14 @@
     <div class="logo">CRUMBS.</div>
 
     <nav>
-      <a href="index.html">Beranda</a>
+      <a href="#home">Beranda</a>
       <a href="#menu">Menu</a>
       <a href="#tentang">Tentang</a>
       <a href="#kontak">Kontak</a>
     </nav>
   </header>
 
-  <section class="hero">
+  <section class="hero" id="home">
     <div>
       <h1>Good Coffee,<br>Good Mood.</h1>
 
@@ -176,36 +194,26 @@
     </div>
   </section>
 
-  <section class="section" id="tentang">
-    <h2>Welcome to Crumbs</h2>
-
-    <p>
-      Crumbs hadir untuk menemani waktu santai
-      kamu dengan pilihan kopi, minuman,
-      dan dessert yang nikmat.
-      Temukan menu favoritmu dan pesan
-      dengan mudah melalui WhatsApp.
-    </p>
-  </section>
-
   <section class="section" id="menu">
     <h2>Our Menu</h2>
 
     <p>
-      Pilihan menu favorit dari Crumbs.
+      Pilihan kopi favorit dari Crumbs.
     </p>
 
     <div class="products">
 
       <div class="product">
-        <img src="img/menu-1.jpg" alt="Menu Crumbs 1">
+        <img src="Americano.jpeg" alt="Americano">
 
-        <h3>Menu Kopi</h3>
+        <h3>Americano</h3>
 
         <p>
-          Nikmati pilihan kopi favorit
-          dari Crumbs.
+          Kopi dengan karakter rasa
+          yang khas dan menyegarkan.
         </p>
+
+        <p class="price">Harga: [isi harga]</p>
 
         <a href="#kontak" class="button">
           Pesan
@@ -213,29 +221,118 @@
       </div>
 
       <div class="product">
-        <img src="img/menu-2.jpg" alt="Menu Crumbs 2">
+        <img src="Applecano.jpeg" alt="Applecano">
 
-        <h3>Menu Dessert</h3>
+        <h3>Applecano</h3>
 
         <p>
-          Dessert manis untuk menemani
+          Perpaduan kopi dengan
+          cita rasa apel.
+        </p>
+
+        <p class="price">Harga: [isi harga]</p>
+
+        <a href="#kontak" class="button">
+          Pesan
+        </a>
+      </div>
+
+      <div class="product">
+        <img src="Aren Pinnata Crumbs.jpeg" alt="Aren Pinnata">
+
+        <h3>Aren Pinnata</h3>
+
+        <p>
+          Kopi dengan sentuhan
+          manis gula aren.
+        </p>
+
+        <p class="price">Harga: [isi harga]</p>
+
+        <a href="#kontak" class="button">
+          Pesan
+        </a>
+      </div>
+
+      <div class="product">
+        <img src="Berrycano.jpeg" alt="Berrycano">
+
+        <h3>Berrycano</h3>
+
+        <p>
+          Perpaduan kopi dengan
+          sensasi rasa berry.
+        </p>
+
+        <p class="price">Harga: [isi harga]</p>
+
+        <a href="#kontak" class="button">
+          Pesan
+        </a>
+      </div>
+
+      <div class="product">
+        <img src="Kopi Susu Sore.jpeg" alt="Kopi Susu Sore">
+
+        <h3>Kopi Susu Sore</h3>
+
+        <p>
+          Kopi susu untuk menemani
           waktu santaimu.
         </p>
 
+        <p class="price">Harga: [isi harga]</p>
+
         <a href="#kontak" class="button">
           Pesan
         </a>
       </div>
 
       <div class="product">
-        <img src="img/menu-3.jpg" alt="Menu Crumbs 3">
+        <img src="Lemoncano.jpeg" alt="Lemoncano">
 
-        <h3>Menu Favorit</h3>
+        <h3>Lemoncano</h3>
 
         <p>
-          Temukan pilihan menu favorit
-          pelanggan Crumbs.
+          Kopi dengan perpaduan
+          rasa lemon yang segar.
         </p>
+
+        <p class="price">Harga: [isi harga]</p>
+
+        <a href="#kontak" class="button">
+          Pesan
+        </a>
+      </div>
+
+      <div class="product">
+        <img src="Matcha Latte.jpeg" alt="Matcha Latte">
+
+        <h3>Matcha Latte</h3>
+
+        <p>
+          Matcha dengan perpaduan
+          susu yang creamy.
+        </p>
+
+        <p class="price">Harga: [isi harga]</p>
+
+        <a href="#kontak" class="button">
+          Pesan
+        </a>
+      </div>
+
+      <div class="product">
+        <img src="Orangecano.jpeg" alt="Orangecano">
+
+        <h3>Orangecano</h3>
+
+        <p>
+          Kopi dengan perpaduan
+          rasa jeruk yang segar.
+        </p>
+
+        <p class="price">Harga: [isi harga]</p>
 
         <a href="#kontak" class="button">
           Pesan
@@ -245,14 +342,28 @@
     </div>
   </section>
 
+  <section class="section about" id="tentang">
+    <h2>Tentang Crumbs</h2>
+
+    <p>
+      Crumbs merupakan UMKM kopi yang hadir
+      untuk menemani aktivitas dan waktu
+      santai dengan pilihan minuman kopi
+      yang beragam.
+    </p>
+
+    <img src="Tempat.jpeg" alt="Tempat Crumbs">
+  </section>
+
   <section class="section" id="kontak">
     <h2>Order Your Favorite</h2>
 
     <p>
-      Tertarik mencoba menu Crumbs?
-      Hubungi kami melalui WhatsApp
-      atau kunjungi media sosial kami.
+      Kunjungi media sosial Crumbs
+      untuk melihat informasi dan menu terbaru.
     </p>
+
+    <br>
 
     <a
       href="https://www.instagram.com/crumbs.bdl/"
@@ -260,6 +371,16 @@
       target="_blank"
     >
       Instagram Crumbs
+    </a>
+
+    <br><br>
+
+    <a
+      href="https://www.tiktok.com/@crumbs.tbk"
+      class="button"
+      target="_blank"
+    >
+      TikTok Crumbs
     </a>
   </section>
 
@@ -269,3 +390,4 @@
 
 </body>
 </html>
+
