@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -5,8 +6,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Crumbs Coffee | Good Coffee, Good Mood</title>
-
-  <meta name="description" content="Temukan kopi dan minuman favoritmu di Crumbs Coffee.">
 
   <style>
     :root {
@@ -16,8 +15,7 @@
       --cream: #f8f6ef;
       --white: #ffffff;
       --text: #202638;
-      --gray: #687083;
-      --border: #e3e8f1;
+      --gray: #687386;
     }
 
     * {
@@ -28,14 +26,19 @@
 
     html {
       scroll-behavior: smooth;
-      scroll-padding-top: 100px;
+      scroll-padding-top: 90px;
     }
 
     body {
       font-family: Arial, Helvetica, sans-serif;
       background: var(--cream);
       color: var(--text);
-      line-height: 1.7;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
     }
 
     img {
@@ -43,86 +46,75 @@
       display: block;
     }
 
-    a {
-      text-decoration: none;
-    }
-
-    .container {
-      width: 90%;
-      max-width: 1200px;
-      margin: auto;
-    }
-
     /* HEADER */
 
-    .header {
+    header {
+      width: 100%;
+      background: var(--blue);
+      color: var(--white);
       position: sticky;
       top: 0;
       z-index: 1000;
-      background: var(--blue);
-      box-shadow: 0 3px 15px rgba(0, 0, 0, 0.12);
+      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
     }
 
-    .nav-container {
-      max-width: 1250px;
+    .navbar {
+      max-width: 1200px;
       margin: auto;
-      padding: 10px 30px;
-
+      padding: 15px 30px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 25px;
     }
 
-    .logo {
+    .brand {
       display: flex;
       align-items: center;
-      flex-shrink: 0;
+      gap: 12px;
+      min-width: 180px;
     }
 
-    .logo img {
-      width: 150px;
+    .brand img {
+      width: 65px;
       height: 65px;
       object-fit: contain;
-      object-position: left center;
+      background: transparent;
     }
 
-    .navbar {
+    .brand-name {
+      font-size: 25px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: white;
+    }
+
+    .nav-links {
       display: flex;
       align-items: center;
-      gap: 28px;
+      gap: 30px;
     }
 
-    .navbar a {
+    .nav-links a {
       color: white;
-      font-size: 15px;
       font-weight: 600;
       transition: 0.3s;
     }
 
-    .navbar a:hover {
+    .nav-links a:hover {
       color: #c8dcff;
-    }
-
-    .menu-toggle {
-      display: none;
-      border: none;
-      background: transparent;
-      color: white;
-      font-size: 28px;
-      cursor: pointer;
     }
 
     /* HERO */
 
     .hero {
-      min-height: 580px;
+      min-height: 620px;
       background:
         linear-gradient(
-          rgba(16, 45, 98, 0.70),
-          rgba(16, 45, 98, 0.70)
+          rgba(12, 35, 78, 0.65),
+          rgba(12, 35, 78, 0.65)
         ),
-        url("Menu Crumbs.jpeg");
+        url("Menu%20Crumbs.jpeg");
 
       background-size: cover;
       background-position: center;
@@ -130,8 +122,8 @@
       align-items: center;
       justify-content: center;
       text-align: center;
+      padding: 80px 25px;
       color: white;
-      padding: 80px 20px;
     }
 
     .hero-content {
@@ -139,24 +131,23 @@
     }
 
     .hero h1 {
-      font-size: clamp(40px, 6vw, 76px);
-      line-height: 1.15;
+      font-size: clamp(42px, 7vw, 78px);
+      line-height: 1.12;
       margin-bottom: 25px;
       font-weight: 800;
     }
 
     .hero p {
-      font-size: 19px;
-      max-width: 700px;
-      margin: 0 auto 35px;
+      font-size: 20px;
+      margin-bottom: 35px;
     }
 
     .btn {
       display: inline-block;
-      padding: 14px 32px;
-      border-radius: 50px;
       background: var(--blue);
       color: white;
+      padding: 15px 35px;
+      border-radius: 50px;
       font-weight: 700;
       transition: 0.3s;
       border: 2px solid var(--blue);
@@ -164,7 +155,6 @@
 
     .btn:hover {
       background: var(--blue-dark);
-      border-color: var(--blue-dark);
       transform: translateY(-3px);
     }
 
@@ -177,52 +167,53 @@
     .btn-white:hover {
       background: var(--blue-light);
       color: var(--blue-dark);
-      border-color: var(--blue-light);
     }
 
     /* GENERAL SECTION */
 
     section {
-      padding: 85px 0;
+      padding: 80px 25px;
+    }
+
+    .container {
+      max-width: 1150px;
+      margin: auto;
     }
 
     .section-title {
       text-align: center;
-      margin-bottom: 50px;
+      margin-bottom: 45px;
     }
 
     .section-title h2 {
+      font-size: 38px;
       color: var(--blue);
-      font-size: clamp(30px, 4vw, 42px);
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
 
     .section-title p {
       color: var(--gray);
-      font-size: 16px;
+      font-size: 17px;
     }
 
     /* ABOUT INTRO */
 
-    .intro {
-      background: var(--white);
+    .welcome {
+      background: var(--cream);
       text-align: center;
     }
 
-    .intro-content {
-      max-width: 850px;
-      margin: auto;
-    }
-
-    .intro h2 {
+    .welcome h2 {
+      font-size: 35px;
       color: var(--blue);
-      font-size: 34px;
       margin-bottom: 20px;
     }
 
-    .intro p {
-      color: #51596b;
+    .welcome p {
+      max-width: 850px;
+      margin: auto;
       font-size: 17px;
+      color: #4c5565;
     }
 
     /* BEST SELLER */
@@ -233,185 +224,149 @@
 
     .product-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 25px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
     }
 
     .product-card {
       background: white;
-      border-radius: 18px;
+      border-radius: 20px;
       overflow: hidden;
-      box-shadow: 0 8px 25px rgba(23, 63, 138, 0.08);
+      box-shadow: 0 8px 25px rgba(23, 63, 138, 0.10);
       transition: 0.3s;
     }
 
     .product-card:hover {
       transform: translateY(-7px);
-      box-shadow: 0 12px 30px rgba(23, 63, 138, 0.15);
+      box-shadow: 0 12px 30px rgba(23, 63, 138, 0.18);
     }
 
     .product-card img {
       width: 100%;
-      height: 240px;
+      height: 280px;
       object-fit: contain;
-      background: white;
       padding: 15px;
+      background: white;
     }
 
     .product-info {
-      padding: 22px;
+      padding: 25px;
       text-align: center;
     }
 
     .product-info h3 {
+      font-size: 23px;
       color: var(--blue);
-      font-size: 21px;
-      margin-bottom: 8px;
+      margin-bottom: 10px;
     }
 
     .product-info p {
       color: var(--gray);
-      font-size: 14px;
       margin-bottom: 15px;
-    }
-
-    .product-price {
-      color: var(--blue-dark);
-      font-weight: 700;
-      font-size: 17px;
     }
 
     .best-label {
       display: inline-block;
-      background: var(--blue);
-      color: white;
-      padding: 4px 12px;
-      border-radius: 20px;
+      background: #fff0c2;
+      color: #765700;
       font-size: 12px;
       font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 30px;
       margin-bottom: 12px;
     }
 
     /* MENU LIST */
 
     .menu-section {
-      background: var(--cream);
+      background: white;
     }
 
-    .menu-note {
+    .menu-intro {
       text-align: center;
       color: var(--gray);
       margin-top: -25px;
       margin-bottom: 35px;
-      font-size: 14px;
-    }
-
-    .menu-wrapper {
-      max-width: 950px;
-      margin: auto;
-      background: white;
-      border-radius: 20px;
-      padding: 35px;
-      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
     }
 
     .menu-category {
       margin-bottom: 35px;
-    }
-
-    .menu-category:last-child {
-      margin-bottom: 0;
+      border: 1px solid #dce5f5;
+      border-radius: 16px;
+      overflow: hidden;
+      background: white;
     }
 
     .category-title {
-      color: var(--blue);
-      font-size: 23px;
-      font-weight: 800;
-      padding-bottom: 12px;
-      border-bottom: 2px solid var(--blue-light);
-      margin-bottom: 15px;
+      background: var(--blue);
+      color: white;
+      padding: 15px 22px;
+      font-size: 21px;
+      font-weight: 700;
     }
 
-    .menu-table {
-      width: 100%;
-      border-collapse: collapse;
+    .menu-item {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 100px 100px;
+      align-items: center;
+      gap: 15px;
+      padding: 16px 22px;
+      border-bottom: 1px solid #edf0f6;
     }
 
-    .menu-table th {
-      text-align: right;
-      color: var(--blue);
-      font-size: 14px;
-      padding: 12px 10px;
-      background: var(--blue-light);
-    }
-
-    .menu-table th:first-child {
-      text-align: left;
-      border-radius: 8px 0 0 8px;
-    }
-
-    .menu-table th:last-child {
-      border-radius: 0 8px 8px 0;
-    }
-
-    .menu-table td {
-      padding: 15px 10px;
-      border-bottom: 1px solid var(--border);
-      vertical-align: middle;
-    }
-
-    .menu-table tr:last-child td {
+    .menu-item:last-child {
       border-bottom: none;
     }
 
-    .menu-table td:first-child {
-      width: 60%;
+    .menu-item:hover {
+      background: #f5f8ff;
     }
 
-    .menu-table td:not(:first-child) {
-      text-align: right;
-      white-space: nowrap;
+    .menu-name {
       font-weight: 700;
-      color: var(--blue-dark);
-    }
-
-    .menu-item-name {
-      font-weight: 700;
+      font-size: 17px;
       color: var(--text);
-      font-size: 16px;
     }
 
-    .menu-item-desc {
-      display: block;
+    .menu-desc {
       color: var(--gray);
-      font-size: 12px;
-      font-weight: 400;
-      line-height: 1.5;
+      font-size: 13px;
       margin-top: 3px;
     }
 
-    .menu-badge {
-      display: inline-block;
-      font-size: 10px;
-      background: #e8f0ff;
+    .menu-price {
+      text-align: center;
+      font-weight: 700;
       color: var(--blue);
-      padding: 2px 7px;
-      border-radius: 10px;
-      margin-left: 5px;
-      vertical-align: middle;
+      font-size: 16px;
+    }
+
+    .price-heading {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 100px 100px;
+      gap: 15px;
+      padding: 12px 22px;
+      background: #eaf1ff;
+      color: var(--blue);
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .price-heading span:first-child {
+      text-align: left;
     }
 
     /* ABOUT */
 
-    .about {
-      background: white;
+    .about-section {
+      background: var(--blue-light);
     }
 
     .about-content {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 50px;
       align-items: center;
+      gap: 45px;
     }
 
     .about-image img {
@@ -419,7 +374,7 @@
       height: 420px;
       object-fit: cover;
       border-radius: 20px;
-      box-shadow: 0 10px 30px rgba(23, 63, 138, 0.12);
+      box-shadow: 0 8px 25px rgba(23, 63, 138, 0.15);
     }
 
     .about-text h2 {
@@ -429,45 +384,27 @@
     }
 
     .about-text p {
-      color: #51596b;
       margin-bottom: 16px;
+      color: #4c5565;
       text-align: justify;
-    }
-
-    .about-highlight {
-      background: var(--blue-light);
-      border-left: 4px solid var(--blue);
-      padding: 18px 22px;
-      border-radius: 8px;
-      color: var(--blue-dark);
-      font-weight: 600;
-      margin-top: 20px;
     }
 
     /* CONTACT */
 
-    .contact {
-      background: var(--blue);
-      color: white;
+    .contact-section {
+      background: white;
       text-align: center;
     }
 
-    .contact .section-title h2 {
-      color: white;
+    .contact-section h2 {
+      color: var(--blue);
+      font-size: 35px;
+      margin-bottom: 15px;
     }
 
-    .contact .section-title p {
-      color: #d9e5ff;
-    }
-
-    .contact-content {
-      max-width: 700px;
-      margin: auto;
-    }
-
-    .contact-content p {
+    .contact-section p {
+      color: var(--gray);
       margin-bottom: 25px;
-      color: #eaf1ff;
     }
 
     .social-links {
@@ -477,132 +414,35 @@
       gap: 15px;
     }
 
-    .social-links a {
-      display: inline-block;
-      padding: 12px 25px;
-      border: 2px solid white;
-      border-radius: 50px;
-      color: white;
-      font-weight: 700;
-      transition: 0.3s;
-    }
-
-    .social-links a:hover {
-      background: white;
-      color: var(--blue);
-    }
-
     /* FOOTER */
 
-    .footer {
+    footer {
       background: var(--blue-dark);
       color: white;
       text-align: center;
-      padding: 25px 15px;
-      font-size: 14px;
+      padding: 25px;
     }
 
-    .footer p {
-      color: #d9e5ff;
+    footer p {
+      font-size: 14px;
     }
 
     /* RESPONSIVE */
 
-    @media (max-width: 1000px) {
+    @media (max-width: 850px) {
+      .navbar {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .nav-links {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
       .product-grid {
         grid-template-columns: repeat(2, 1fr);
-      }
-
-      .about-content {
-        gap: 30px;
-      }
-    }
-
-    @media (max-width: 768px) {
-      html {
-        scroll-padding-top: 150px;
-      }
-
-      .nav-container {
-        padding: 10px 20px;
-        flex-wrap: wrap;
-      }
-
-      .logo img {
-        width: 125px;
-        height: 55px;
-      }
-
-      .menu-toggle {
-        display: block;
-      }
-
-      .navbar {
-        display: none;
-        width: 100%;
-        flex-direction: column;
-        align-items: center;
-        gap: 0;
-        padding: 10px 0;
-      }
-
-      .navbar.active {
-        display: flex;
-      }
-
-      .navbar a {
-        width: 100%;
-        text-align: center;
-        padding: 12px;
-      }
-
-      .hero {
-        min-height: 500px;
-        padding: 60px 20px;
-      }
-
-      .hero p {
-        font-size: 16px;
-      }
-
-      section {
-        padding: 65px 0;
-      }
-
-      .product-grid {
-        grid-template-columns: 1fr;
-        max-width: 420px;
-        margin: auto;
-      }
-
-      .product-card img {
-        height: 260px;
-      }
-
-      .menu-wrapper {
-        padding: 20px 12px;
-      }
-
-      .category-title {
-        font-size: 20px;
-      }
-
-      .menu-table th,
-      .menu-table td {
-        padding: 12px 6px;
-        font-size: 13px;
-      }
-
-      .menu-item-name {
-        font-size: 14px;
-      }
-
-      .menu-item-desc {
-        font-size: 11px;
-      }
-
-      .menu-table td:first-child {
-        width: 55%;
       }
 
       .about-content {
@@ -610,27 +450,79 @@
       }
 
       .about-image img {
-        height: 300px;
-      }
-
-      .about-text h2 {
-        font-size: 29px;
+        height: 320px;
       }
     }
 
-    @media (max-width: 380px) {
-      .menu-table th,
-      .menu-table td {
+    @media (max-width: 550px) {
+      .navbar {
+        padding: 12px 15px;
+      }
+
+      .brand img {
+        width: 50px;
+        height: 50px;
+      }
+
+      .brand-name {
+        font-size: 21px;
+      }
+
+      .nav-links {
+        gap: 12px;
+        font-size: 13px;
+      }
+
+      .hero {
+        min-height: 500px;
+      }
+
+      .hero p {
+        font-size: 16px;
+      }
+
+      section {
+        padding: 60px 15px;
+      }
+
+      .section-title h2 {
+        font-size: 30px;
+      }
+
+      .product-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .product-card img {
+        height: 250px;
+      }
+
+      .menu-item,
+      .price-heading {
+        grid-template-columns: minmax(0, 1fr) 65px 65px;
+        gap: 8px;
+        padding: 13px 12px;
+      }
+
+      .menu-name {
+        font-size: 14px;
+      }
+
+      .menu-desc {
         font-size: 11px;
-        padding: 10px 4px;
       }
 
-      .menu-item-name {
-        font-size: 12px;
+      .menu-price {
+        font-size: 13px;
       }
 
-      .menu-item-desc {
-        font-size: 10px;
+      .category-title {
+        font-size: 18px;
+      }
+
+      .about-text h2,
+      .contact-section h2 {
+        font-size: 29px;
       }
     }
   </style>
@@ -639,30 +531,36 @@
 <body>
 
   <!-- HEADER -->
-  <header class="header">
-    <div class="nav-container">
+  <header>
+    <nav class="navbar">
 
-      <a href="#beranda" class="logo">
-        <img src="crumbs-logo.png" alt="Logo Crumbs Coffee">
+      <a href="#beranda" class="brand">
+
+        <!-- LOGO CRUMBS -->
+        <img
+          src="./Logo%20Crumbs.png"
+          alt="Logo Crumbs Coffee"
+          id="crumbsLogo"
+        >
+
+        <span class="brand-name">CRUMBS.</span>
+
       </a>
 
-      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
-        ☰
-      </button>
-
-      <nav class="navbar" id="navbar">
+      <div class="nav-links">
         <a href="#beranda">Beranda</a>
         <a href="#best-seller">Best Seller</a>
         <a href="#menu">Menu</a>
         <a href="#tentang">Tentang</a>
         <a href="#kontak">Kontak</a>
-      </nav>
+      </div>
 
-    </div>
+    </nav>
   </header>
 
   <!-- HERO -->
   <section class="hero" id="beranda">
+
     <div class="hero-content">
 
       <h1>Good Coffee,<br>Good Mood.</h1>
@@ -677,126 +575,129 @@
       </a>
 
     </div>
+
   </section>
 
-  <!-- INTRO -->
-  <section class="intro">
-    <div class="container intro-content">
+  <!-- WELCOME -->
+  <section class="welcome">
+
+    <div class="container">
 
       <h2>Welcome to Crumbs</h2>
 
       <p>
         Crumbs Coffee hadir untuk menemani waktu santai kamu dengan
-        pilihan kopi, minuman segar, dan berbagai rasa yang menarik.
-        Kami ingin menghadirkan pengalaman menikmati minuman yang
-        menyenangkan, baik saat kamu sedang beraktivitas, berkumpul
-        bersama teman, maupun sekadar menikmati waktu sendiri.
+        pilihan kopi, minuman segar, dan berbagai varian rasa yang
+        menarik. Kami menghadirkan minuman yang dapat dinikmati saat
+        beraktivitas, belajar, bekerja, maupun berkumpul bersama teman.
+        Dengan pilihan menu yang beragam dan harga yang terjangkau,
+        Crumbs menjadi tempat untuk menikmati momen sederhana dengan
+        secangkir minuman favorit.
       </p>
 
     </div>
+
   </section>
 
   <!-- BEST SELLER -->
   <section class="best-seller" id="best-seller">
+
     <div class="container">
 
       <div class="section-title">
         <h2>Best Seller</h2>
-        <p>Menu favorit yang wajib kamu coba di Crumbs.</p>
+        <p>Menu favorit pelanggan Crumbs Coffee.</p>
       </div>
 
       <div class="product-grid">
 
-        <!-- PRODUCT 1 -->
+        <!-- KOPI SUSU SORE -->
         <div class="product-card">
+
           <img
-            src="Kopi Susu Sore.jpeg"
-            alt="Kopi Susu Sore Crumbs"
-            loading="lazy"
+            src="./Kopi%20Susu%20Sore.jpeg"
+            alt="Kopi Susu Sore"
           >
 
           <div class="product-info">
+
             <span class="best-label">BEST SELLER</span>
+
             <h3>Kopi Susu Sore</h3>
+
             <p>
-              Perpaduan espresso dan susu creamy
-              yang cocok menemani waktu santai.
+              Perpaduan espresso dan creamy fresh milk
+              dengan rasa kopi yang nikmat.
             </p>
-            <div class="product-price">
-              Reguler 10K | Large 13K
-            </div>
+
+            <strong>Reguler: Rp10.000</strong><br>
+            <strong>Large: Rp13.000</strong>
+
           </div>
+
         </div>
 
-        <!-- PRODUCT 2 -->
+        <!-- AREN PINNATA -->
         <div class="product-card">
+
           <img
-            src="Matcha Latte.jpeg"
-            alt="Matcha Latte Crumbs"
-            loading="lazy"
-          >
-
-          <div class="product-info">
-            <span class="best-label">BEST SELLER</span>
-            <h3>Matcha Latte</h3>
-            <p>
-              Matcha dengan perpaduan susu creamy
-              untuk rasa yang lembut dan nikmat.
-            </p>
-            <div class="product-price">
-              Reguler 12K | Large 15K
-            </div>
-          </div>
-        </div>
-
-        <!-- PRODUCT 3 -->
-        <div class="product-card">
-          <img
-            src="Americano.jpeg"
-            alt="Americano Crumbs"
-            loading="lazy"
-          >
-
-          <div class="product-info">
-            <span class="best-label">BEST SELLER</span>
-            <h3>Americano</h3>
-            <p>
-              Espresso dan air yang menghasilkan
-              karakter kopi yang khas.
-            </p>
-            <div class="product-price">
-              Reguler 12K | Large 15K
-            </div>
-          </div>
-        </div>
-
-        <!-- PRODUCT 4 -->
-        <div class="product-card">
-          <img
-            src="Aren Pinnata Crumbs.jpeg"
+            src="./Aren%20Pinnata%20Crumbs.jpeg"
             alt="Aren Pinnata Crumbs"
-            loading="lazy"
           >
 
           <div class="product-info">
+
             <span class="best-label">BEST SELLER</span>
-            <h3>Aren Pinnata</h3>
+
+            <h3>Aren Pinnata Crumbs</h3>
+
             <p>
-              Espresso, susu segar, dan gula aren
-              dengan rasa manis yang nikmat.
+              Espresso, fresh milk, dan palm sugar
+              dengan cita rasa manis yang khas.
             </p>
-            <div class="product-price">
-              Reguler 13K | Large 16K
-            </div>
+
+            <strong>Reguler: Rp13.000</strong><br>
+            <strong>Large: Rp16.000</strong>
+
           </div>
+
+        </div>
+
+        <!-- MATCHA LATTE -->
+        <div class="product-card">
+
+          <img
+            src="./Matcha%20Latte.jpeg"
+            alt="Matcha Latte"
+          >
+
+          <div class="product-info">
+
+            <span class="best-label">FAVORITE</span>
+
+            <h3>Matcha Latte</h3>
+
+            <p>
+              Matcha powder dengan fresh milk
+              yang creamy dan menyegarkan.
+            </p>
+
+            <strong>Reguler: Rp12.000</strong><br>
+            <strong>Large: Rp15.000</strong>
+
+          </div>
+
         </div>
 
       </div>
+
     </div>
+
   </section>
 
   <!-- MENU -->
   <section class="menu-section" id="menu">
+
     <div class="container">
 
       <div class="section-title">
@@ -804,278 +705,217 @@
         <p>Pilihan kopi dan minuman favorit dari Crumbs.</p>
       </div>
 
-      <p class="menu-note">
-        Harga dalam ribuan rupiah. Tanda "-" berarti ukuran tersebut tidak tersedia.
+      <p class="menu-intro">
+        Harga dalam rupiah. Pilih ukuran minuman sesuai selera.
       </p>
 
-      <div class="menu-wrapper">
+      <!-- COFFEE SERIES -->
+      <div class="menu-category">
 
-        <!-- COFFEE SERIES -->
-        <div class="menu-category">
-
-          <h3 class="category-title">Coffee Series</h3>
-
-          <table class="menu-table">
-            <thead>
-              <tr>
-                <th>Menu</th>
-                <th>Reguler</th>
-                <th>Large</th>
-              </tr>
-            </thead>
-
-            <tbody>
-
-              <tr>
-                <td>
-                  <span class="menu-item-name">Americano</span>
-                  <span class="menu-item-desc">
-                    Espresso, Water
-                  </span>
-                </td>
-                <td>12K</td>
-                <td>15K</td>
-              </tr>
-
-              <tr>
-                <td>
-                  <span class="menu-item-name">Applecano</span>
-                  <span class="menu-item-desc">
-                    Espresso, Water, Apple Juice
-                  </span>
-                </td>
-                <td>13K</td>
-                <td>-</td>
-              </tr>
-
-              <tr>
-                <td>
-                  <span class="menu-item-name">Berrycano</span>
-                  <span class="menu-item-desc">
-                    Espresso, Water, Berry Juice
-                  </span>
-                </td>
-                <td>13K</td>
-                <td>-</td>
-              </tr>
-
-              <tr>
-                <td>
-                  <span class="menu-item-name">Lemoncano</span>
-                  <span class="menu-item-desc">
-                    Espresso, Water, Lemon Juice
-                  </span>
-                </td>
-                <td>13K</td>
-                <td>-</td>
-              </tr>
-
-              <tr>
-                <td>
-                  <span class="menu-item-name">Orangecano</span>
-                  <span class="menu-badge">NEW</span>
-                  <span class="menu-item-desc">
-                    Espresso, Water, Orange Juice
-                  </span>
-                </td>
-                <td>13K</td>
-                <td>-</td>
-              </tr>
-
-              <tr>
-                <td>
-                  <span class="menu-item-name">Kopi Susu Sore</span>
-                  <span class="menu-item-desc">
-                    Espresso, Creamy Fresh Milk
-                  </span>
-                </td>
-                <td>10K</td>
-                <td>13K</td>
-              </tr>
-
-              <tr>
-                <td>
-                  <span class="menu-item-name">Aren Pinnata Crumbs</span>
-                  <span class="menu-item-desc">
-                    Espresso, Fresh Milk, Palm Sugar
-                  </span>
-                </td>
-                <td>13K</td>
-                <td>16K</td>
-              </tr>
-
-              <tr>
-                <td>
-                  <span class="menu-item-name">Hazelnut Latte</span>
-                  <span class="menu-badge">NEW</span>
-                  <span class="menu-item-desc">
-                    Hazelnut Syrup, Condensed Milk, Espresso
-                  </span>
-                </td>
-                <td>13K</td>
-                <td>16K</td>
-              </tr>
-
-              <tr>
-                <td>
-                  <span class="menu-item-name">Vanilla Latte</span>
-                  <span class="menu-item-desc">
-                    Vanilla Syrup, Condensed Milk, Espresso
-                  </span>
-                </td>
-                <td>13K</td>
-                <td>16K</td>
-              </tr>
-
-              <tr>
-                <td>
-                  <span class="menu-item-name">Butterscotch Latte</span>
-                  <span class="menu-item-desc">
-                    Butterscotch Syrup, Condensed Milk, Espresso
-                  </span>
-                </td>
-                <td>13K</td>
-                <td>16K</td>
-              </tr>
-
-              <tr>
-                <td>
-                  <span class="menu-item-name">Latte</span>
-                  <span class="menu-item-desc">
-                    Espresso, Fresh Milk
-                  </span>
-                </td>
-                <td>12K</td>
-                <td>15K</td>
-              </tr>
-
-            </tbody>
-          </table>
+        <div class="category-title">
+          Coffee Series
         </div>
 
-        <!-- NON COFFEE -->
-        <div class="menu-category">
-
-          <h3 class="category-title">Non Coffee</h3>
-
-          <table class="menu-table">
-            <thead>
-              <tr>
-                <th>Menu</th>
-                <th>Reguler</th>
-                <th>Large</th>
-              </tr>
-            </thead>
-
-            <tbody>
-
-              <tr>
-                <td>
-                  <span class="menu-item-name">Milo Boom</span>
-                  <span class="menu-item-desc">
-                    Milo Powder, Creamy Fresh Milk
-                  </span>
-                </td>
-                <td>12K</td>
-                <td>15K</td>
-              </tr>
-
-              <tr>
-                <td>
-                  <span class="menu-item-name">Matcha</span>
-                  <span class="menu-item-desc">
-                    Matcha Powder, Creamy Fresh Milk
-                  </span>
-                </td>
-                <td>12K</td>
-                <td>15K</td>
-              </tr>
-
-              <tr>
-                <td>
-                  <span class="menu-item-name">Pink Lava</span>
-                  <span class="menu-item-desc">
-                    Pink Syrup, Creamy Fresh Milk
-                  </span>
-                </td>
-                <td>10K</td>
-                <td>13K</td>
-              </tr>
-
-              <tr>
-                <td>
-                  <span class="menu-item-name">Milky Orange</span>
-                  <span class="menu-badge">NEW</span>
-                  <span class="menu-item-desc">
-                    Sweet Orange and Creamy Milk
-                  </span>
-                </td>
-                <td>10K</td>
-                <td>13K</td>
-              </tr>
-
-            </tbody>
-          </table>
+        <div class="price-heading">
+          <span>Menu</span>
+          <span>Reguler</span>
+          <span>Large</span>
         </div>
 
-        <!-- FRUITY TEA -->
-        <div class="menu-category">
+        <div class="menu-item">
+          <div>
+            <div class="menu-name">Americano</div>
+            <div class="menu-desc">Espresso, Water</div>
+          </div>
+          <div class="menu-price">Rp10.000</div>
+          <div class="menu-price">Rp13.000</div>
+        </div>
 
-          <h3 class="category-title">Fruity Tea</h3>
+        <div class="menu-item">
+          <div>
+            <div class="menu-name">Applecano</div>
+            <div class="menu-desc">Espresso, Water, Apple Juice</div>
+          </div>
+          <div class="menu-price">Rp13.000</div>
+          <div class="menu-price">-</div>
+        </div>
 
-          <table class="menu-table">
-            <thead>
-              <tr>
-                <th>Menu</th>
-                <th>Reguler</th>
-                <th>Large</th>
-              </tr>
-            </thead>
+        <div class="menu-item">
+          <div>
+            <div class="menu-name">Lemoncano</div>
+            <div class="menu-desc">Espresso, Water, Lemon Juice</div>
+          </div>
+          <div class="menu-price">Rp13.000</div>
+          <div class="menu-price">-</div>
+        </div>
 
-            <tbody>
+        <div class="menu-item">
+          <div>
+            <div class="menu-name">Orangecano</div>
+            <div class="menu-desc">Espresso, Water, Orange Juice</div>
+          </div>
+          <div class="menu-price">Rp13.000</div>
+          <div class="menu-price">-</div>
+        </div>
 
-              <tr>
-                <td>
-                  <span class="menu-item-name">Lemon Tea</span>
-                  <span class="menu-item-desc">
-                    Lemon, Tea, Water
-                  </span>
-                </td>
-                <td>10K</td>
-                <td>-</td>
-              </tr>
+        <div class="menu-item">
+          <div>
+            <div class="menu-name">Kopi Susu Sore</div>
+            <div class="menu-desc">Espresso, Creamy Fresh Milk</div>
+          </div>
+          <div class="menu-price">Rp10.000</div>
+          <div class="menu-price">Rp13.000</div>
+        </div>
 
-              <tr>
-                <td>
-                  <span class="menu-item-name">Lychee Tea</span>
-                  <span class="menu-item-desc">
-                    Lychee, Tea, Water
-                  </span>
-                </td>
-                <td>10K</td>
-                <td>-</td>
-              </tr>
+        <div class="menu-item">
+          <div>
+            <div class="menu-name">Aren Pinnata Crumbs</div>
+            <div class="menu-desc">Espresso, Fresh Milk, Palm Sugar</div>
+          </div>
+          <div class="menu-price">Rp13.000</div>
+          <div class="menu-price">Rp16.000</div>
+        </div>
 
-            </tbody>
-          </table>
+        <div class="menu-item">
+          <div>
+            <div class="menu-name">Hazelnut Latte</div>
+            <div class="menu-desc">Hazelnut syrup, condensed milk, espresso</div>
+          </div>
+          <div class="menu-price">Rp13.000</div>
+          <div class="menu-price">Rp16.000</div>
+        </div>
+
+        <div class="menu-item">
+          <div>
+            <div class="menu-name">Vanilla Latte</div>
+            <div class="menu-desc">Vanilla syrup, condensed milk, espresso</div>
+          </div>
+          <div class="menu-price">Rp13.000</div>
+          <div class="menu-price">Rp16.000</div>
+        </div>
+
+        <div class="menu-item">
+          <div>
+            <div class="menu-name">Butterscotch Latte</div>
+            <div class="menu-desc">Butterscotch syrup, condensed milk, espresso</div>
+          </div>
+          <div class="menu-price">Rp13.000</div>
+          <div class="menu-price">Rp16.000</div>
+        </div>
+
+        <div class="menu-item">
+          <div>
+            <div class="menu-name">Latte</div>
+            <div class="menu-desc">Espresso, Fresh Milk</div>
+          </div>
+          <div class="menu-price">Rp12.000</div>
+          <div class="menu-price">Rp15.000</div>
         </div>
 
       </div>
+
+      <!-- NON COFFEE -->
+      <div class="menu-category">
+
+        <div class="category-title">
+          Non Coffee Series
+        </div>
+
+        <div class="price-heading">
+          <span>Menu</span>
+          <span>Reguler</span>
+          <span>Large</span>
+        </div>
+
+        <div class="menu-item">
+          <div>
+            <div class="menu-name">Milo Boom</div>
+            <div class="menu-desc">Milo powder, creamy fresh milk</div>
+          </div>
+          <div class="menu-price">Rp12.000</div>
+          <div class="menu-price">Rp15.000</div>
+        </div>
+
+        <div class="menu-item">
+          <div>
+            <div class="menu-name">Matcha</div>
+            <div class="menu-desc">Matcha powder, creamy fresh milk</div>
+          </div>
+          <div class="menu-price">Rp12.000</div>
+          <div class="menu-price">Rp15.000</div>
+        </div>
+
+        <div class="menu-item">
+          <div>
+            <div class="menu-name">Pink Lava</div>
+            <div class="menu-desc">Pink syrup, creamy fresh milk</div>
+          </div>
+          <div class="menu-price">Rp10.000</div>
+          <div class="menu-price">Rp13.000</div>
+        </div>
+
+        <div class="menu-item">
+          <div>
+            <div class="menu-name">Milky Orange</div>
+            <div class="menu-desc">Sweet orange and creamy milk</div>
+          </div>
+          <div class="menu-price">Rp10.000</div>
+          <div class="menu-price">Rp13.000</div>
+        </div>
+
+      </div>
+
+      <!-- FRUITY TEA -->
+      <div class="menu-category">
+
+        <div class="category-title">
+          Fruity Tea
+        </div>
+
+        <div class="price-heading">
+          <span>Menu</span>
+          <span>Reguler</span>
+          <span>Large</span>
+        </div>
+
+        <div class="menu-item">
+          <div>
+            <div class="menu-name">Lemon Tea</div>
+            <div class="menu-desc">Lemon, Tea, Water</div>
+          </div>
+          <div class="menu-price">-</div>
+          <div class="menu-price">Rp10.000</div>
+        </div>
+
+        <div class="menu-item">
+          <div>
+            <div class="menu-name">Lychee Tea</div>
+            <div class="menu-desc">Lychee, Tea, Water</div>
+          </div>
+          <div class="menu-price">-</div>
+          <div class="menu-price">Rp10.000</div>
+        </div>
+
+      </div>
+
     </div>
+
   </section>
 
-  <!-- ABOUT CRUMBS -->
-  <section class="about" id="tentang">
+  <!-- ABOUT -->
+  <section class="about-section" id="tentang">
+
     <div class="container">
 
       <div class="about-content">
 
         <div class="about-image">
+
           <img
-            src="Tempat.jpeg"
+            src="./Tempat.jpeg"
             alt="Tempat Crumbs Coffee"
-            loading="lazy"
           >
+
         </div>
 
         <div class="about-text">
@@ -1083,116 +923,112 @@
           <h2>About Crumbs</h2>
 
           <p>
-            Crumbs Coffee merupakan usaha minuman yang menghadirkan
-            berbagai pilihan kopi dan minuman non-kopi untuk menemani
-            aktivitas sehari-hari. Dengan pilihan menu yang beragam,
-            Crumbs berusaha memberikan pengalaman menikmati minuman
-            yang praktis, menyenangkan, dan sesuai dengan selera pelanggan.
+            Crumbs Coffee merupakan UMKM minuman kopi yang hadir
+            untuk memberikan pengalaman menikmati kopi dan minuman
+            kekinian dengan pilihan rasa yang beragam.
           </p>
 
           <p>
-            Crumbs menyediakan berbagai pilihan minuman berbasis espresso,
-            seperti Americano, Latte, Kopi Susu Sore, dan Aren Pinnata
-            Crumbs. Selain kopi, tersedia juga pilihan minuman non-kopi
-            seperti Matcha, Milo Boom, Pink Lava, serta berbagai
-            pilihan fruity tea yang menyegarkan.
+            Crumbs menawarkan berbagai menu, mulai dari kopi berbasis
+            espresso, kopi susu, latte dengan berbagai varian rasa,
+            hingga minuman non-coffee dan fruity tea. Setiap pilihan
+            menu dirancang untuk memberikan variasi bagi pelanggan
+            dengan selera yang berbeda.
           </p>
 
           <p>
-            Melalui suasana tempat yang nyaman dan pilihan menu yang
-            beragam, Crumbs menjadi salah satu pilihan untuk menikmati
-            waktu santai, berkumpul bersama teman, maupun membeli
-            minuman saat menjalani aktivitas di lingkungan kampus.
+            Dengan harga yang terjangkau dan pilihan ukuran minuman,
+            Crumbs menjadi alternatif bagi mahasiswa dan masyarakat
+            yang ingin menikmati minuman favorit di sela aktivitas
+            sehari-hari.
           </p>
 
           <p>
-            Website katalog digital ini dibuat untuk membantu pelanggan
-            mengenal Crumbs dengan lebih mudah. Informasi menu,
-            deskripsi produk, ukuran, dan harga disajikan dalam satu
-            halaman sehingga pelanggan dapat melihat pilihan minuman
-            sebelum datang atau melakukan pemesanan.
+            Melalui pengembangan digital, Crumbs diharapkan dapat
+            memperluas jangkauan informasi produk, memudahkan
+            pelanggan mengenali menu dan harga, serta memperkuat
+            identitas merek melalui media digital.
           </p>
-
-          <div class="about-highlight">
-            Crumbs Coffee — Good Coffee, Good Mood.
-          </div>
 
         </div>
+
       </div>
+
     </div>
+
   </section>
 
   <!-- CONTACT -->
-  <section class="contact" id="kontak">
+  <section class="contact-section" id="kontak">
+
     <div class="container">
 
-      <div class="section-title">
-        <h2>Find Us</h2>
-        <p>Ikuti Crumbs dan temukan informasi terbaru.</p>
+      <h2>Let's Connect</h2>
+
+      <p>
+        Ikuti media sosial Crumbs Coffee untuk melihat
+        informasi menu dan update terbaru.
+      </p>
+
+      <div class="social-links">
+
+        <a
+          href="https://www.instagram.com/crumbs.bdl/"
+          target="_blank"
+          rel="noopener"
+          class="btn"
+        >
+          Instagram
+        </a>
+
+        <a
+          href="https://www.tiktok.com/@crumbs.tbk"
+          target="_blank"
+          rel="noopener"
+          class="btn"
+        >
+          TikTok
+        </a>
+
       </div>
 
-      <div class="contact-content">
-
-        <p>
-          Jangan lewatkan menu favorit dan informasi terbaru
-          dari Crumbs Coffee. Kunjungi media sosial kami
-          untuk melihat berbagai pilihan minuman.
-        </p>
-
-        <div class="social-links">
-
-          <a
-            href="https://www.instagram.com/crumbs.bdl/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Instagram
-          </a>
-
-          <a
-            href="https://www.tiktok.com/@crumbs.tbk"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            TikTok
-          </a>
-
-        </div>
-      </div>
     </div>
+
   </section>
 
   <!-- FOOTER -->
-  <footer class="footer">
+  <footer>
+
     <p>
-      &copy; <span id="year"></span> Crumbs Coffee.
-      All Rights Reserved.
+      © 2026 Crumbs Coffee.
+      Good Coffee, Good Mood.
     </p>
-    <p>Good Coffee, Good Mood.</p>
+
   </footer>
 
-  <!-- JAVASCRIPT -->
+  <!-- LOGO FALLBACK -->
   <script>
-    // Tahun otomatis
-    document.getElementById("year").textContent =
-      new Date().getFullYear();
+    const logo = document.getElementById("crumbsLogo");
 
-    // Navigasi mobile
-    const menuToggle = document.getElementById("menuToggle");
-    const navbar = document.getElementById("navbar");
+    const logoOptions = [
+      "./Logo%20Crumbs.png",
+      "./Logo%20Crumbs.jpeg",
+      "./Logo%20Crumbs.jpg",
+      "./logo-crumbs.png",
+      "./logo.png"
+    ];
 
-    menuToggle.addEventListener("click", function () {
-      navbar.classList.toggle("active");
-    });
+    let logoIndex = 0;
 
-    // Tutup menu setelah link diklik
-    const navLinks = document.querySelectorAll(".navbar a");
+    logo.onerror = function () {
+      logoIndex++;
 
-    navLinks.forEach(function (link) {
-      link.addEventListener("click", function () {
-        navbar.classList.remove("active");
-      });
-    });
+      if (logoIndex < logoOptions.length) {
+        logo.src = logoOptions[logoIndex];
+      } else {
+        logo.style.display = "none";
+      }
+    };
   </script>
 
 </body>
