@@ -26,7 +26,7 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 100px;
+    scroll-padding-top: 110px;
 }
 
 body {
@@ -57,7 +57,6 @@ header {
     box-shadow: 0 3px 15px rgba(0,0,0,0.12);
 }
 
-/* LOGO */
 .logo {
     display: flex;
     align-items: center;
@@ -68,12 +67,9 @@ header {
     width: 190px;
     height: 75px;
     object-fit: contain;
-
-    /* Mengubah logo biru menjadi putih */
     filter: brightness(0) invert(1);
 }
 
-/* NAVIGATION */
 nav {
     display: flex;
     align-items: center;
@@ -323,29 +319,79 @@ section {
     color: #a0a7b2;
 }
 
-/* ================= ABOUT ================= */
+/* ================= ABOUT CRUMBS ================= */
 
 .about {
-    background: var(--blue);
-    color: white;
+    background: var(--blue-light);
+    color: var(--text);
 }
 
 .about-container {
-    max-width: 1000px;
+    max-width: 1100px;
     margin: auto;
+}
+
+.about-title {
     text-align: center;
+    margin-bottom: 45px;
 }
 
-.about h2 {
+.about-title h2 {
     font-size: 38px;
-    margin-bottom: 25px;
+    color: var(--blue);
+    margin-bottom: 12px;
 }
 
-.about p {
+.about-title p {
+    color: var(--gray);
     font-size: 17px;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.about-image {
+    width: 100%;
+    height: 430px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(20, 55, 115, 0.15);
+    background: white;
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.about-text h3 {
+    font-size: 28px;
+    color: var(--blue);
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    font-size: 16px;
     line-height: 1.9;
-    margin-bottom: 18px;
-    color: #edf3ff;
+    color: #424b5e;
+    margin-bottom: 17px;
+}
+
+.about-highlight {
+    margin-top: 25px;
+    padding: 18px 22px;
+    background: white;
+    border-left: 5px solid var(--blue);
+    border-radius: 8px;
+    color: var(--blue-dark);
+    font-weight: bold;
+    font-size: 17px;
 }
 
 /* ================= CONTACT ================= */
@@ -355,30 +401,54 @@ section {
     text-align: center;
 }
 
+.contact-container {
+    max-width: 850px;
+    margin: auto;
+}
+
 .contact h2 {
     color: var(--blue);
-    font-size: 36px;
+    font-size: 38px;
     margin-bottom: 15px;
 }
 
-.contact p {
+.contact-description {
     color: var(--gray);
     font-size: 17px;
-    margin-bottom: 25px;
+    margin-bottom: 35px;
 }
 
-.contact-btn {
-    display: inline-block;
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.social-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-width: 210px;
+    padding: 16px 28px;
     background: var(--blue);
     color: white;
-    padding: 15px 35px;
-    border-radius: 30px;
+    border-radius: 50px;
+    font-size: 16px;
     font-weight: bold;
     transition: 0.3s;
 }
 
-.contact-btn:hover {
+.social-link:hover {
     background: var(--blue-dark);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(20, 55, 115, 0.18);
+}
+
+.social-link span {
+    font-size: 20px;
 }
 
 /* ================= FOOTER ================= */
@@ -389,6 +459,10 @@ footer {
     text-align: center;
     padding: 25px 15px;
     font-size: 14px;
+}
+
+footer p {
+    margin: 4px 0;
 }
 
 /* ================= RESPONSIVE ================= */
@@ -417,6 +491,14 @@ footer {
 
     .hero {
         min-height: 600px;
+    }
+
+    .about-content {
+        gap: 30px;
+    }
+
+    .about-image {
+        height: 350px;
     }
 }
 
@@ -464,9 +546,7 @@ footer {
         padding: 60px 5%;
     }
 
-    .section-title h2,
-    .about h2,
-    .contact h2 {
+    .section-title h2 {
         font-size: 30px;
     }
 
@@ -506,6 +586,46 @@ footer {
 
     .menu-item-price {
         font-size: 14px;
+    }
+
+    /* ABOUT MOBILE */
+    .about-title h2 {
+        font-size: 30px;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .about-image {
+        height: 280px;
+    }
+
+    .about-text h3 {
+        font-size: 24px;
+    }
+
+    .about-text p {
+        font-size: 15px;
+    }
+
+    /* CONTACT MOBILE */
+    .contact h2 {
+        font-size: 30px;
+    }
+
+    .contact-description {
+        font-size: 15px;
+    }
+
+    .social-links {
+        flex-direction: column;
+    }
+
+    .social-link {
+        width: 100%;
+        max-width: 300px;
     }
 }
 </style>
@@ -555,7 +675,6 @@ footer {
 
     <div class="best-seller-grid">
 
-        <!-- AMERICANO -->
         <div class="product-card">
             <div class="product-image">
                 <img src="Americano.jpeg" alt="Americano">
@@ -563,20 +682,12 @@ footer {
 
             <div class="product-info">
                 <h3>Americano</h3>
-                <p>
-                    Kopi dengan karakter rasa yang khas,
-                    kuat, dan menyegarkan.
-                </p>
-
-                <div class="price">
-                    Reguler 12K | Large 15K
-                </div>
-
+                <p>Kopi dengan karakter rasa yang khas dan menyegarkan.</p>
+                <div class="price">Reguler 12K | Large 15K</div>
                 <a href="#menu" class="product-btn">Lihat Menu</a>
             </div>
         </div>
 
-        <!-- KOPI SUSU SORE -->
         <div class="product-card">
             <div class="product-image">
                 <img src="Kopi%20Susu%20Sore.jpeg" alt="Kopi Susu Sore">
@@ -584,20 +695,12 @@ footer {
 
             <div class="product-info">
                 <h3>Kopi Susu Sore</h3>
-                <p>
-                    Perpaduan espresso dan creamy fresh milk
-                    dengan rasa yang lembut.
-                </p>
-
-                <div class="price">
-                    Reguler 10K | Large 13K
-                </div>
-
+                <p>Perpaduan espresso dan creamy fresh milk yang lembut.</p>
+                <div class="price">Reguler 10K | Large 13K</div>
                 <a href="#menu" class="product-btn">Lihat Menu</a>
             </div>
         </div>
 
-        <!-- AREN PINNATA -->
         <div class="product-card">
             <div class="product-image">
                 <img src="Aren%20Pinnata%20Crumbs.jpeg" alt="Aren Pinnata Crumbs">
@@ -605,20 +708,12 @@ footer {
 
             <div class="product-info">
                 <h3>Aren Pinnata Crumbs</h3>
-                <p>
-                    Espresso, fresh milk, dan gula aren
-                    dengan cita rasa manis yang khas.
-                </p>
-
-                <div class="price">
-                    Reguler 13K | Large 16K
-                </div>
-
+                <p>Espresso, fresh milk, dan gula aren dengan rasa manis khas.</p>
+                <div class="price">Reguler 13K | Large 16K</div>
                 <a href="#menu" class="product-btn">Lihat Menu</a>
             </div>
         </div>
 
-        <!-- MATCHA LATTE -->
         <div class="product-card">
             <div class="product-image">
                 <img src="Matcha%20Latte.jpeg" alt="Matcha Latte">
@@ -626,20 +721,12 @@ footer {
 
             <div class="product-info">
                 <h3>Matcha Latte</h3>
-                <p>
-                    Matcha dengan creamy fresh milk
-                    yang lembut dan nikmat.
-                </p>
-
-                <div class="price">
-                    Reguler 12K | Large 15K
-                </div>
-
+                <p>Matcha dengan creamy fresh milk yang lembut dan nikmat.</p>
+                <div class="price">Reguler 12K | Large 15K</div>
                 <a href="#menu" class="product-btn">Lihat Menu</a>
             </div>
         </div>
 
-        <!-- APPLECANO -->
         <div class="product-card">
             <div class="product-image">
                 <img src="Applecano.jpeg" alt="Applecano">
@@ -647,20 +734,12 @@ footer {
 
             <div class="product-info">
                 <h3>Applecano</h3>
-                <p>
-                    Perpaduan espresso, water,
-                    dan apple juice yang menyegarkan.
-                </p>
-
-                <div class="price">
-                    Reguler 13K
-                </div>
-
+                <p>Perpaduan espresso, water, dan apple juice yang menyegarkan.</p>
+                <div class="price">Reguler 13K</div>
                 <a href="#menu" class="product-btn">Lihat Menu</a>
             </div>
         </div>
 
-        <!-- BERRY CANO -->
         <div class="product-card">
             <div class="product-image">
                 <img src="Berrycano.jpeg" alt="Berrycano">
@@ -668,15 +747,8 @@ footer {
 
             <div class="product-info">
                 <h3>Berrycano</h3>
-                <p>
-                    Perpaduan espresso dan cita rasa
-                    buah berry yang segar.
-                </p>
-
-                <div class="price">
-                    Reguler 13K
-                </div>
-
+                <p>Perpaduan espresso dan cita rasa berry yang segar.</p>
+                <div class="price">Reguler 13K</div>
                 <a href="#menu" class="product-btn">Lihat Menu</a>
             </div>
         </div>
@@ -684,7 +756,7 @@ footer {
     </div>
 </section>
 
-<!-- ================= MENU ================= -->
+<!-- ================= OUR MENU ================= -->
 
 <section class="menu-section" id="menu">
 
@@ -696,11 +768,10 @@ footer {
     <div class="menu-container">
 
         <!-- COFFEE SERIES -->
+
         <div class="menu-category">
 
-            <div class="category-title">
-                Coffee Series
-            </div>
+            <div class="category-title">Coffee Series</div>
 
             <div class="menu-price-header">
                 <div>Menu</div>
@@ -810,11 +881,10 @@ footer {
         </div>
 
         <!-- NON COFFEE -->
+
         <div class="menu-category">
 
-            <div class="category-title">
-                Non Coffee
-            </div>
+            <div class="category-title">Non Coffee</div>
 
             <div class="menu-price-header">
                 <div>Menu</div>
@@ -861,11 +931,10 @@ footer {
         </div>
 
         <!-- FRUITY TEA -->
+
         <div class="menu-category">
 
-            <div class="category-title">
-                Fruity Tea
-            </div>
+            <div class="category-title">Fruity Tea</div>
 
             <div class="menu-price-header">
                 <div>Menu</div>
@@ -896,42 +965,68 @@ footer {
     </div>
 </section>
 
-<!-- ================= ABOUT ================= -->
+<!-- ================= ABOUT CRUMBS ================= -->
 
 <section class="about" id="tentang">
 
     <div class="about-container">
 
-        <h2>About Crumbs</h2>
+        <div class="about-title">
+            <h2>About Crumbs</h2>
+            <p>Kenali lebih dekat Crumbs Coffee.</p>
+        </div>
 
-        <p>
-            Crumbs Coffee hadir sebagai tempat untuk menikmati kopi
-            dan minuman favorit dengan suasana yang nyaman.
-            Kami percaya bahwa secangkir kopi bukan hanya tentang rasa,
-            tetapi juga tentang momen yang tercipta saat menikmatinya.
-        </p>
+        <div class="about-content">
 
-        <p>
-            Dengan pilihan menu yang beragam, mulai dari coffee series,
-            non coffee, hingga fruity tea, Crumbs Coffee ingin memberikan
-            pengalaman minum yang menyenangkan untuk berbagai selera.
-        </p>
+            <!-- FOTO TEMPAT CRUMBS -->
+            <div class="about-image">
+                <img src="Tempat.jpeg" alt="Tempat Crumbs Coffee">
+            </div>
 
-        <p>
-            Kami menghadirkan perpaduan rasa yang menarik,
-            mulai dari kopi klasik yang menyegarkan hingga minuman
-            dengan cita rasa manis dan creamy.
-        </p>
+            <!-- PENJELASAN CRUMBS -->
+            <div class="about-text">
 
-        <p>
-            Crumbs Coffee menjadi teman untuk memulai hari,
-            beristirahat sejenak, mengerjakan aktivitas,
-            atau menikmati waktu santai bersama orang-orang terdekat.
-        </p>
+                <h3>More Than Just Coffee</h3>
 
-        <p>
-            <strong>Crumbs Coffee — Good Coffee, Good Mood.</strong>
-        </p>
+                <p>
+                    Crumbs Coffee merupakan UMKM yang menghadirkan
+                    berbagai pilihan kopi dan minuman dengan cita rasa
+                    yang menarik. Kami hadir untuk menemani berbagai
+                    aktivitas sehari-hari melalui sajian minuman yang
+                    nikmat dan suasana yang nyaman.
+                </p>
+
+                <p>
+                    Crumbs menyediakan beragam pilihan menu,
+                    mulai dari coffee series dengan karakter rasa kopi
+                    yang khas, non coffee untuk pilihan minuman
+                    yang lebih beragam, hingga fruity tea yang
+                    menyegarkan.
+                </p>
+
+                <p>
+                    Setiap menu memiliki karakter dan perpaduan rasa
+                    tersendiri, sehingga pelanggan dapat memilih
+                    minuman sesuai selera dan suasana hati.
+                    Crumbs ingin menjadi pilihan untuk menikmati
+                    waktu santai, berkumpul bersama teman,
+                    maupun menemani aktivitas produktif.
+                </p>
+
+                <p>
+                    Melalui katalog digital ini, pelanggan dapat
+                    mengenal produk Crumbs dengan lebih mudah,
+                    melihat pilihan menu, serta mengetahui harga
+                    sebelum melakukan pemesanan.
+                </p>
+
+                <div class="about-highlight">
+                    Crumbs Coffee — Good Coffee, Good Mood.
+                </div>
+
+            </div>
+
+        </div>
 
     </div>
 </section>
@@ -940,34 +1035,51 @@ footer {
 
 <section class="contact" id="kontak">
 
-    <h2>Let's Connect</h2>
+    <div class="contact-container">
 
-    <p>
-        Ingin mengetahui lebih lanjut tentang Crumbs Coffee?
-        Hubungi kami dan temukan minuman favoritmu.
-    </p>
+        <h2>Connect With Crumbs</h2>
 
-    <!-- Ganti nomor WhatsApp sesuai nomor Crumbs -->
-    <a
-        href="https://wa.me/628XXXXXXXXXX"
-        target="_blank"
-        class="contact-btn"
-    >
-        Hubungi Crumbs
-    </a>
+        <p class="contact-description">
+            Ikuti Crumbs Coffee di media sosial untuk melihat
+            informasi menu, produk favorit, dan update terbaru
+            dari Crumbs.
+        </p>
+
+        <div class="social-links">
+
+            <!-- INSTAGRAM -->
+            <a
+                href="https://www.instagram.com/crumbs.bdl/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link"
+            >
+                <span>Instagram</span>
+                @crumbs.bdl
+            </a>
+
+            <!-- TIKTOK -->
+            <a
+                href="https://www.tiktok.com/@crumbs.tbk"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link"
+            >
+                <span>TikTok</span>
+                @crumbs.tbk
+            </a>
+
+        </div>
+
+    </div>
 
 </section>
 
 <!-- ================= FOOTER ================= -->
 
 <footer>
-    <p>
-        © 2026 Crumbs Coffee. All Rights Reserved.
-    </p>
-
-    <p>
-        Good Coffee, Good Mood.
-    </p>
+    <p>© 2026 Crumbs Coffee. All Rights Reserved.</p>
+    <p>Good Coffee, Good Mood.</p>
 </footer>
 
 </body>
